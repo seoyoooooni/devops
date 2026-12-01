@@ -1,0 +1,16 @@
+$ kubectl top pods -l app=guestbook   # 평소
+NAME                         CPU(cores)   MEMORY(bytes)   
+guestbook-5fbbc9689b-q8skz   6m           32Mi            
+guestbook-5fbbc9689b-tjx7g   7m           29Mi            
+guestbook-5fbbc9689b-zzwvc   19m          34Mi            
+
+$ kubectl run load --image=busybox --restart=Never -- sh -c "while true; do wget -q -O /dev/null http://guestbook/; done"
+$ kubectl top pods   # 부하 1분 후
+NAME                         CPU(cores)   MEMORY(bytes)   
+guestbook-5fbbc9689b-q8skz   50m          34Mi            
+guestbook-5fbbc9689b-tjx7g   64m          31Mi            
+guestbook-5fbbc9689b-zzwvc   59m          35Mi            
+load                         447m         6Mi             
+redis-57d7f66958-wtkz2       20m          12Mi            
+
+$ kubectl delete pod load

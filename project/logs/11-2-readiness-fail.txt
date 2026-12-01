@@ -1,0 +1,19 @@
+$ kubectl exec deploy/redis -- sh -c 'redis-cli -a "$REDIS_PASSWORD" CLIENT PAUSE 40000 ALL'   # Redis를 40초간 멈춤
+OK
+5s: q8skz(1/1,R=0) tjx7g(1/1,R=0) zzwvc(1/1,R=0)   endpoint-ready=true,true,true,
+10s: q8skz(1/1,R=0) tjx7g(1/1,R=0) zzwvc(1/1,R=0)   endpoint-ready=true,true,true,
+15s: q8skz(0/1,R=0) tjx7g(0/1,R=0) zzwvc(0/1,R=0)   endpoint-ready=false,false,false,
+20s: q8skz(0/1,R=0) tjx7g(0/1,R=0) zzwvc(0/1,R=0)   endpoint-ready=false,false,false,
+25s: q8skz(0/1,R=0) tjx7g(0/1,R=0) zzwvc(0/1,R=0)   endpoint-ready=false,false,false,
+30s: q8skz(0/1,R=0) tjx7g(0/1,R=0) zzwvc(0/1,R=0)   endpoint-ready=false,false,false,
+35s: q8skz(0/1,R=0) tjx7g(0/1,R=0) zzwvc(0/1,R=0)   endpoint-ready=false,false,false,
+40s: q8skz(0/1,R=0) tjx7g(1/1,R=0) zzwvc(1/1,R=0)   endpoint-ready=false,true,true,
+45s: q8skz(1/1,R=0) tjx7g(1/1,R=0) zzwvc(1/1,R=0)   endpoint-ready=true,true,true,
+50s: q8skz(1/1,R=0) tjx7g(1/1,R=0) zzwvc(1/1,R=0)   endpoint-ready=true,true,true,
+55s: q8skz(1/1,R=0) tjx7g(1/1,R=0) zzwvc(1/1,R=0)   endpoint-ready=true,true,true,
+60s: q8skz(1/1,R=0) tjx7g(1/1,R=0) zzwvc(1/1,R=0)   endpoint-ready=true,true,true,
+
+$ kubectl get events --sort-by=.lastTimestamp | grep -i readiness | tail -3
+27s         Warning   Unhealthy           pod/guestbook-5fbbc9689b-zzwvc    Readiness probe failed: Get "http://10.244.0.50:5000/readyz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+26s         Warning   Unhealthy           pod/guestbook-5fbbc9689b-tjx7g    Readiness probe failed: Get "http://10.244.0.51:5000/readyz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+24s         Warning   Unhealthy           pod/guestbook-5fbbc9689b-q8skz    Readiness probe failed: Get "http://10.244.0.48:5000/readyz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)

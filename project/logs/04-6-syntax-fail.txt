@@ -1,0 +1,4 @@
+invalid-syntax: Expected a parameter or the end of the parameter list
+invalid-syntax: unexpected EOF while parsing
+Found 2 errors.
+##[error]Process completed with exit code 1.

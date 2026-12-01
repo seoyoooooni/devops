@@ -1,0 +1,12 @@
+
+✓ main Build and Push Image · 46006033623
+Triggered via push about 1 minute ago
+
+JOBS
+✓ build in 1m13s (ID 140529301558)
+
+ARTIFACTS
+seoyoooooni~devops~EJORIC.dockerbuild
+
+For more information about the job, try: gh run view --job=140529301558
+View this run on GitHub: https://github.com/seoyoooooni/devops/actions/runs/46006033623

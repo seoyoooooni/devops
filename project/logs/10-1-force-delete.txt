@@ -1,0 +1,15 @@
+$ kubectl get pods -l app=guestbook
+NAME                         READY   STATUS    RESTARTS   AGE
+guestbook-5fbbc9689b-l4n5j   1/1     Running   0          6m8s
+guestbook-5fbbc9689b-q8skz   1/1     Running   0          6m14s
+guestbook-5fbbc9689b-zzwvc   1/1     Running   0          6m2s
+
+$ kubectl delete pod guestbook-5fbbc9689b-l4n5j --force --grace-period=0
+Warning: Immediate deletion does not wait for confirmation that the running resource has been terminated. The resource may continue to run on the cluster indefinitely.
+pod "guestbook-5fbbc9689b-l4n5j" force deleted from default namespace
+
+$ kubectl get pods -l app=guestbook   # 6초 후
+NAME                         READY   STATUS    RESTARTS   AGE
+guestbook-5fbbc9689b-q8skz   1/1     Running   0          6m20s
+guestbook-5fbbc9689b-tjx7g   1/1     Running   0          6s
+guestbook-5fbbc9689b-zzwvc   1/1     Running   0          6m8s

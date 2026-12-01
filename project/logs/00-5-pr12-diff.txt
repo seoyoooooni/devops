@@ -1,0 +1,16 @@
+commit 883129029941c553a84a5942d9e1a965b2bb887f
+Author: seoyoooooni <choiseoyooni1016@naver.com>
+Date:   Wed Nov 25 11:27:42 2026 +0900
+
+    배포: 6087efd (#12)
+
+diff --git a/guestbook/k8s/deployment.yaml b/guestbook/k8s/deployment.yaml
+index 9c2d3f0..2a14b8c 100644
+--- a/guestbook/k8s/deployment.yaml
++++ b/guestbook/k8s/deployment.yaml
+@@ -1,4 +1,4 @@
+-apiVersion: apps/v1
++apiVersion: apps/6087efd
+ kind: Deployment
+ metadata:
+   name: guestbook

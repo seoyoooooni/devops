@@ -1,0 +1,10 @@
+$ kubectl top nodes
+NAME       CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+minikube   301m         3%       2267Mi          28%         
+
+$ kubectl top pods
+NAME                         CPU(cores)   MEMORY(bytes)   
+guestbook-5fbbc9689b-q8skz   3m           27Mi            
+guestbook-5fbbc9689b-tjx7g   3m           27Mi            
+guestbook-5fbbc9689b-zzwvc   3m           27Mi            
+redis-57d7f66958-wtkz2       6m           20Mi            

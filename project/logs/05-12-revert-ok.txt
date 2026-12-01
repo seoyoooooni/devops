@@ -1,0 +1,4 @@
+NAME                         READY   STATUS    RESTARTS   AGE
+guestbook-5fbbc9689b-l4n5j   1/1     Running   0          75s
+guestbook-5fbbc9689b-q8skz   1/1     Running   0          81s
+guestbook-5fbbc9689b-zzwvc   1/1     Running   0          69s

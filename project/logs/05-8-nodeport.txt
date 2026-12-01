@@ -1,0 +1,2 @@
+NAME        TYPE       CLUSTER-IP       EXTERNAL-IP   PORT(S)        AGE
+guestbook   NodePort   10.108.165.115   <none>        80:30081/TCP   23d

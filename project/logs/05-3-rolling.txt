@@ -1,0 +1,6 @@
+22:40:43 guestbook-7fc85f4467-tmt72(1/1,Running) guestbook-7fc85f4467-wzzlv(1/1,Running) 
+22:40:46 guestbook-7fc85f4467-tmt72(1/1,Running) guestbook-7fc85f4467-wzzlv(1/1,Running) guestbook-df697568c-x8fxm(0/1,Running) 
+22:40:49 guestbook-7fc85f4467-tmt72(1/1,Running) guestbook-7fc85f4467-wzzlv(1/1,Running) guestbook-df697568c-x8fxm(0/1,Running) 
+22:40:53 guestbook-7fc85f4467-tmt72(1/1,Running) guestbook-7fc85f4467-wzzlv(1/1,Terminating) guestbook-df697568c-ktlff(0/1,Running) guestbook-df697568c-x8fxm(1/1,Running) 
+22:40:56 guestbook-7fc85f4467-tmt72(1/1,Running) guestbook-7fc85f4467-wzzlv(1/1,Terminating) guestbook-df697568c-ktlff(0/1,Running) guestbook-df697568c-x8fxm(1/1,Running) 
+22:40:59 guestbook-7fc85f4467-tmt72(1/1,Terminating) guestbook-7fc85f4467-wzzlv(1/1,Terminating) guestbook-df697568c-ktlff(1/1,Running) guestbook-df697568c-x8fxm(1/1,Running) 

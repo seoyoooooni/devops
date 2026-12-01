@@ -1,0 +1,7 @@
+## ConfigMap (클러스터)
+APP_TITLE=서윤 THEME_COLOR=#9a7b4f
+## 실행 중인 Pod의 환경 변수
+방명록 (k8s)
+#16a34a
+## 화면 제목
+<h1>방명록 (k8s) v2v2v2vv2</h1>

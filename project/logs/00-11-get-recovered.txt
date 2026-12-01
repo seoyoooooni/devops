@@ -1,0 +1,12 @@
+NAME                        READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES                                  SELECTOR
+deployment.apps/guestbook   2/2     2            2           19s   web          ghcr.io/seoyoooooni/guestbook:6087efd   app=guestbook
+deployment.apps/redis       1/1     1            1           16d   redis        redis:7-alpine                          app=redis
+
+NAME                                   DESIRED   CURRENT   READY   AGE   CONTAINERS   IMAGES                                  SELECTOR
+replicaset.apps/guestbook-7fc85f4467   2         2         2       19s   web          ghcr.io/seoyoooooni/guestbook:6087efd   app=guestbook,pod-template-hash=7fc85f4467
+replicaset.apps/redis-57d7f66958       1         1         1       16d   redis        redis:7-alpine                          app=redis,pod-template-hash=57d7f66958
+
+NAME                             READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+pod/guestbook-7fc85f4467-tmt72   1/1     Running   0          19s   10.244.0.33   minikube   <none>           <none>
+pod/guestbook-7fc85f4467-wzzlv   1/1     Running   0          19s   10.244.0.32   minikube   <none>           <none>
+pod/redis-57d7f66958-wtkz2       1/1     Running   0          16d   10.244.0.10   minikube   <none>           <none>

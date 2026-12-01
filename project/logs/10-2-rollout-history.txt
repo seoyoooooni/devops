@@ -1,0 +1,13 @@
+$ kubectl rollout history deployment/guestbook
+deployment.apps/guestbook 
+REVISION  CHANGE-CAUSE
+3         <none>
+4         <none>
+6         <none>
+7         <none>
+
+
+3|guestbook-7fc85f4467|ghcr.io/seoyoooooni/guestbook:6087efd|/healthz|0
+4|guestbook-df697568c|ghcr.io/seoyoooooni/guestbook:7d63707|/healthz|0
+6|guestbook-7dbcd8bf56|ghcr.io/seoyoooooni/guestbook:0dfe965|/healthzz|0
+7|guestbook-5fbbc9689b|ghcr.io/seoyoooooni/guestbook:0dfe965|/healthz|3
