@@ -1,0 +1,5 @@
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: - Changes must be made through a pull request.        
+remote: - Required status check "build" is expected.        
+ ! [remote rejected] main -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/seoyoooooni/devops.git'

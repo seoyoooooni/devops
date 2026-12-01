@@ -1,0 +1,20 @@
+#7 Argo Cd App 기록
+#8 replicas 4
+#9 Revert "replicas 4 (#8)"
+#10 hello ConfigMap 추가
+#12 배포: 6087efd
+#13 이미지 태그 수정 및 apiVersion 복구
+#14 chore: .DS_Store, __pycache__ Git 추적 제외
+#15 fix: deployment.yaml kind 복구, 이미지를 CI 이미지(guestbook:6087efd)로 수정
+#16 docs: secret.yaml.example 추가 (실제 값은 Git 밖)
+#17 ops: hello ConfigMap 삭제 (prune 확인)
+#18 feat: 제목 문구를 CI/CD로 변경
+#20 docs: week12 README 작성 (GitHub Actions)
+#21 config: APP_TITLE 서윤, THEME_COLOR 베이지(#9a7b4f)로 변경
+#22 배포: 7d63707 (제목 CI/CD)
+#23 ops: guestbook replicas 2 → 3
+#24 feat: 카드 배경 검정, 남기기 버튼 글자 흰색으로 변경
+#25 배포: 0dfe965 (디자인: 카드 검정, 버튼 글자 흰색)
+#26 ops: NodePort 30080 → 30081
+#27 test: livenessProbe 경로 일부러 틀리게 (/healthzz)
+#28 Revert "test: livenessProbe 경로 일부러 틀리게 (/healthzz) (#27)"

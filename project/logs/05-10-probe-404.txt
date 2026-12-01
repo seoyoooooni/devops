@@ -1,0 +1,3 @@
+    Liveness:   http-get http://:5000/healthzz delay=5s timeout=1s period=10s #success=1 #failure=3
+  Normal   Killing    43s                kubelet            spec.containers{web}: Container web failed liveness probe, will be restarted
+  Warning  Unhealthy  3s (x4 over 63s)   kubelet            spec.containers{web}: Liveness probe failed: HTTP probe failed with statuscode: 404

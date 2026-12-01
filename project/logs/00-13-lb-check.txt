@@ -1,0 +1,12 @@
+{"hostname":"guestbook-7fc85f4467-wzzlv","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-tmt72","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-wzzlv","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-wzzlv","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-tmt72","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-tmt72","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-wzzlv","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-tmt72","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-wzzlv","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-wzzlv","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-tmt72","status":"ok"}
+{"hostname":"guestbook-7fc85f4467-tmt72","status":"ok"}

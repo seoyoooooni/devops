@@ -1,0 +1,14 @@
+## kubectl set image (손으로)
+deployment.apps/guestbook image updated
+5s: ghcr.io/seoyoooooni/guestbook:7d63707 / argo: Synced
+10s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+15s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+20s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+25s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+30s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+35s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+40s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+45s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+50s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+55s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced
+60s: ghcr.io/seoyoooooni/guestbook:6087efd / argo: Synced

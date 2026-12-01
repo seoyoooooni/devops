@@ -1,0 +1,12 @@
+## kubectl scale --replicas=10 (손으로)
+deployment.apps/guestbook scaled
+3s: spec.replicas=10 pods=10
+6s: spec.replicas=3 pods=3
+9s: spec.replicas=3 pods=3
+12s: spec.replicas=3 pods=3
+15s: spec.replicas=3 pods=3
+18s: spec.replicas=3 pods=3
+21s: spec.replicas=3 pods=3
+24s: spec.replicas=3 pods=3
+27s: spec.replicas=3 pods=3
+30s: spec.replicas=3 pods=3

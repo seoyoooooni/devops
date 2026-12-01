@@ -1,0 +1,7 @@
+configmap/guestbook-config configured (server dry run)
+deployment.apps/guestbook created (server dry run)
+configmap/hello configured (server dry run)
+deployment.apps/redis configured (server dry run)
+service/redis configured (server dry run)
+secret/guestbook-secret configured (server dry run)
+service/guestbook configured (server dry run)

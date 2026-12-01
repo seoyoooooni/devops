@@ -1,0 +1,26 @@
+commit cf15f38d175908f5d77a55dca6e5b848875e8fbc
+Author: seoyoooooni <choiseoyooni1016@naver.com>
+Date:   Wed Nov 25 11:35:26 2026 +0900
+
+    이미지 태그 수정 및 apiVersion 복구 (#13)
+
+diff --git a/guestbook/k8s/deployment.yaml b/guestbook/k8s/deployment.yaml
+index 2a14b8c..cbfb46c 100644
+--- a/guestbook/k8s/deployment.yaml
++++ b/guestbook/k8s/deployment.yaml
+@@ -1,5 +1,4 @@
+-apiVersion: apps/6087efd
+-kind: Deployment
++apiVersion: apps/v1
+ metadata:
+   name: guestbook
+ spec:
+@@ -14,7 +13,7 @@ spec:
+     spec:
+       containers:
+         - name: web
+-          image: ghcr.io/makyraen/inhatc-devops-guestbook:v1
++          image: ghcr.io/seoyoooooni/inhatc-devops-guestbook:6087efd
+           ports:
+             - containerPort: 5000
+           envFrom:

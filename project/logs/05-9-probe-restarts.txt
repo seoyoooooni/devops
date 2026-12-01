@@ -1,0 +1,18 @@
+00:19:54 5fbbc9689b-9ckpv(1/1,Running,R=0) 5fbbc9689b-cxrgk(1/1,Running,R=0) 5fbbc9689b-rhtm2(1/1,Running,R=0)  argo=Synced/Healthy
+00:20:00 5fbbc9689b-9ckpv(1/1,Running,R=0) 5fbbc9689b-cxrgk(1/1,Running,R=0) 5fbbc9689b-rhtm2(1/1,Running,R=0) 7dbcd8bf56-x4sg6(0/1,Running,R=0)  argo=Synced/Progressing
+00:20:05 5fbbc9689b-9ckpv(1/1,Running,R=0) 5fbbc9689b-cxrgk(1/1,Terminating,R=0) 5fbbc9689b-rhtm2(1/1,Running,R=0) 7dbcd8bf56-qr5bc(0/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Progressing
+00:20:10 5fbbc9689b-9ckpv(1/1,Terminating,R=0) 5fbbc9689b-cxrgk(1/1,Terminating,R=0) 5fbbc9689b-rhtm2(1/1,Running,R=0) 7dbcd8bf56-6fcct(0/1,ContainerCreating,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Progressing
+00:20:15 5fbbc9689b-9ckpv(1/1,Terminating,R=0) 5fbbc9689b-cxrgk(1/1,Terminating,R=0) 5fbbc9689b-rhtm2(1/1,Running,R=0) 7dbcd8bf56-6fcct(0/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Progressing
+00:20:20 5fbbc9689b-9ckpv(1/1,Terminating,R=0) 5fbbc9689b-cxrgk(1/1,Terminating,R=0) 5fbbc9689b-rhtm2(1/1,Terminating,R=0) 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Healthy
+00:20:26 5fbbc9689b-9ckpv(1/1,Terminating,R=0) 5fbbc9689b-cxrgk(1/1,Terminating,R=0) 5fbbc9689b-rhtm2(1/1,Terminating,R=0) 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Healthy
+00:20:31 5fbbc9689b-9ckpv(1/1,Terminating,R=0) 5fbbc9689b-cxrgk(1/1,Terminating,R=0) 5fbbc9689b-rhtm2(1/1,Terminating,R=0) 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Healthy
+00:20:36 5fbbc9689b-9ckpv(1/1,Terminating,R=0) 5fbbc9689b-rhtm2(1/1,Terminating,R=0) 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Healthy
+00:20:41 5fbbc9689b-rhtm2(1/1,Terminating,R=0) 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Healthy
+00:20:46 5fbbc9689b-rhtm2(1/1,Terminating,R=0) 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Healthy
+00:20:52 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(1/1,Running,R=0)  argo=Synced/Healthy
+00:20:57 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(0/1,Running,R=1)  argo=Synced/Progressing
+00:21:02 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(1/1,Running,R=0) 7dbcd8bf56-x4sg6(0/1,Running,R=1)  argo=Synced/Progressing
+00:21:07 7dbcd8bf56-6fcct(1/1,Running,R=0) 7dbcd8bf56-qr5bc(0/1,Running,R=1) 7dbcd8bf56-x4sg6(1/1,Running,R=1)  argo=Synced/Progressing
+00:21:12 7dbcd8bf56-6fcct(0/1,Running,R=1) 7dbcd8bf56-qr5bc(1/1,Running,R=1) 7dbcd8bf56-x4sg6(1/1,Running,R=1)  argo=Synced/Progressing
+00:21:17 7dbcd8bf56-6fcct(1/1,Running,R=1) 7dbcd8bf56-qr5bc(1/1,Running,R=1) 7dbcd8bf56-x4sg6(1/1,Running,R=1)  argo=Synced/Healthy
+00:21:23 7dbcd8bf56-6fcct(1/1,Running,R=1) 7dbcd8bf56-qr5bc(1/1,Running,R=1) 7dbcd8bf56-x4sg6(1/1,Running,R=1)  argo=Synced/Healthy
